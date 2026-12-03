@@ -1,4 +1,4 @@
-# Oleksii Boiko — Resume / CV
+# Oleksii Boiko — Resume
 
 The latest version of my resume is available online:
 👉 **[View Resume (PDF)](https://alexwrtq.github.io/resume/)**
@@ -14,4 +14,4 @@ Software Engineering student (Odesa Law Academy, 2026–2030) with a strong back
 
 ### Contact Information
 * **Email:** [alexwrtq@icloud.com](mailto:alexwrtq@icloud.com)
-* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/alexwrtq/)
+* **LinkedIn:** [linkedin.com/in/alexwrtq/](https://www.linkedin.com/in/alexwrtq/)
